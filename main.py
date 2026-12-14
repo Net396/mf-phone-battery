@@ -12,6 +12,7 @@ TEXT = (
 
 
 def main():
+    # Word cap, not character cap: 25 words or fewer.
     assert "\n" not in TEXT and len(TEXT.split()) <= 25, len(TEXT.split())
     out = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(out, exist_ok=True)
